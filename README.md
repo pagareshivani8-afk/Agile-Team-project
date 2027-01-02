@@ -7,7 +7,7 @@ This is a mini project developed as part of the Agile Processes practical.
 To understand Agile methodology and learn team collaboration using GitHub.
 
 ## Team Members 
-1.Shivani Pagare 
+1.Shivani Pagare
 2.Kolhe Vaishnavi
 3.Dube Pallavi
 4.Pangavhane Pranali
