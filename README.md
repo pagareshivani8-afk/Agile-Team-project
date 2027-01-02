@@ -35,4 +35,4 @@ Wed Application
 -  feature-dashboard: Used for dashboard development.
 - feature-api: Used for API development.
 ## Project Status
- Initial project setup completed. 
+ Initial project setup completed.
