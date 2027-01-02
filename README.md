@@ -16,19 +16,16 @@ To understand Agile methodology and learn team collaboration using GitHub
 
 ## Project Domain
 Wed Application
-
 ## Technologies Used
 -HTML
 -CSS
 -JavaScript
 -PHP
 -MySQL
-
 ## Features
 -User Login
 -Dashboard
 -Data Management
-  
 ## Branching Strategy
 - main: Contains stable project code.
 - feature-login: Used for login feature development. 
